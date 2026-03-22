@@ -101,7 +101,7 @@ function Dashboard() {
               </TableCell>
               <TableCell sx={{ fontWeight: "bold" }}>Location</TableCell>
               <TableCell sx={{ fontWeight: "bold" }} align="right">
-                Price ($/hr)
+                Price Per Hour
               </TableCell>
               <TableCell sx={{ fontWeight: "bold" }} align="center">
                 Actions
