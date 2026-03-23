@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1774256708264,
+    "name": "tite",
+    "capacity": "69",
+    "location": "bahay",
+    "price": "399"
+  },
+  {
+    "id": 1774257745891,
+    "name": "Balai Emman",
+    "capacity": "5",
+    "location": "Near SMU jHS",
+    "price": "67"
+  },
+  {
+    "id": 1774259038643,
+    "name": "Casa de Papel",
+    "capacity": "1233",
+    "location": "Spain",
+    "price": "599"
+  }
+]
